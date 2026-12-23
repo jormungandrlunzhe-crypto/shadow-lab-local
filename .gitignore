@@ -1,0 +1,15 @@
+*
+!/.gitignore
+!/*.py
+!/*.bat
+!/timeline_ocr.cs
+!/README.md
+!/requirements.txt
+!/cards.latest.zhCN.json
+!/hearth_extra.zhCN.json
+!/tests/
+!/tests/test_shadow_*.py
+/fast_model.py
+/shadow_lessons.py
+/shadow_memory.py
+/*.tmp.py
