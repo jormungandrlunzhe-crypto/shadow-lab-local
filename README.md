@@ -1,5 +1,15 @@
 # Shadow Lab 本地版
 
+## English overview
+
+Shadow Lab reads Hearthstone’s local `Power.log` on Windows and uses a card database and fixed rules to suggest opening swaps, actions and targets. Saved matches can be reviewed offline. The local version makes no remote model calls.
+
+The [decision code](shadow_decisions.py) ranks opening hands by preferring to replace cards costing four or more. This gives a reproducible baseline for future comparisons with model decisions. Token savings and decision quality have yet to be measured.
+
+Read-only mode is the default. Optional mouse input can affect live games. For offline checks, run `py -3 -B -m unittest discover -s tests`. OCR tests are skipped when the OCR component has not been built. Keep personal logs and replays out of shared packages.
+
+## 中文说明
+
 在 Windows 上读取炉石传说的 Power.log，显示起手换牌建议、候选动作、发现选项和目标。可离线回看本机记录。判断使用随包卡表和固定规则，无需登录模型服务。
 
 ## 使用
